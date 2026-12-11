@@ -1,0 +1,18 @@
+{
+  "geode": "v6.0.0",
+  "gd": { "android": "2.2091" },
+  "id": "yourname.collabeditor-2209",
+  "name": "CollabEditor (2.2091)",
+  "version": "v0.1.0",
+  "developer": "YourName",
+  "description": "CollabEditor build for GD 2.2091. Collabs with the 2.2081 build.",
+  "tags": ["editor", "online", "utility"],
+  "settings": {
+    "server-url": { "type": "string", "name": "Sync server", "default": "wss://YOUR-SERVER.example/collab" },
+    "show-cursors": { "type": "bool", "name": "Show collaborator dots", "default": true },
+    "show-toasts": { "type": "bool", "name": "Edit notifications", "default": true },
+    "streamer-mode": { "type": "bool", "name": "Streamer mode (hide names + codes)", "default": true },
+    "share-camera": { "type": "bool", "name": "Share my camera position", "default": true },
+    "share-playtest": { "type": "bool", "name": "Let collaborators watch my playtests", "default": false }
+  }
+}
