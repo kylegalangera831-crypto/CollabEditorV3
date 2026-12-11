@@ -1,0 +1,16 @@
+name: Build
+on: [push, workflow_dispatch]
+jobs:
+  build-2081:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: geode-sdk/build-geode-mod@main
+        with: { sdk: v5.10.1, target: Android64, combine: true }   # TODO verify inputs
+  build-2091:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp variants/mod-2209.json mod.json
+      - uses: geode-sdk/build-geode-mod@main
+        with: { sdk: v6.0.0, target: Android64, combine: true, cmake-flags: "-DCMAKE_CXX_FLAGS=-DCE_GD2209" }  # TODO verify
